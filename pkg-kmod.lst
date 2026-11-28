@@ -65,7 +65,6 @@ security/isal-kmod
 security/quantis-kmod
 sysutils/acerhdf-kmod
 sysutils/devctl-jail-kmod
-sysutils/kvmclock-kmod
 sysutils/pefs-kmod
 sysutils/sysctlbyname-improved-kmod
 sysutils/sysctlinfo-kmod
