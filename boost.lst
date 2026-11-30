@@ -264,15 +264,12 @@ security/botan3
 security/fizz
 security/i2pd
 security/kleopatra
-security/spass
-security/spass-qt5
 sysutils/frand
 sysutils/glogg
 sysutils/logstalgia
 sysutils/nix
 textproc/cg3
 textproc/libixion
-textproc/libkolabxml
 textproc/luceneplusplus
 textproc/source-highlight
 textproc/xmlwrapp

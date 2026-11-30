@@ -1077,7 +1077,6 @@ multimedia/kamoso
 multimedia/kdemultimedia
 multimedia/kdemultimedia-ffmpegthumbs
 multimedia/kdenlive
-multimedia/kmplayer
 multimedia/linux-rl9-gstreamer1
 multimedia/linux-rl9-gstreamer1-libav
 multimedia/mkvtoolnix@all
@@ -1283,7 +1282,6 @@ net/ktnef
 net/libgravatar
 net/libkgapi
 net/libksieve
-net/libmaia
 net/libproxy
 net/mailcommon
 net/mailimporter
@@ -1456,8 +1454,6 @@ security/py-gpg
 security/py-mkpasswd
 security/qtkeychain@all
 security/qtkeychain@qt6
-security/spass
-security/spass-qt5
 security/sshguard
 security/ssl-admin
 security/sudo
@@ -1708,7 +1704,6 @@ textproc/kf6-sonnet
 textproc/kf6-syntax-highlighting
 textproc/kompare
 textproc/kreport
-textproc/libkolabxml
 textproc/libkomparediff2
 textproc/libxml2-python
 textproc/markdownpart

@@ -757,7 +757,6 @@ net/ktnef
 net/libgravatar
 net/libkgapi
 net/libksieve
-net/libmaia
 net/libmediawiki
 net/libproxy-kde
 net/mailcommon
@@ -1060,7 +1059,6 @@ textproc/kf5-sonnet
 textproc/kf5-syntax-highlighting
 textproc/kompare
 textproc/kreport
-textproc/libkolabxml
 textproc/libkomparediff2
 textproc/markdownpart
 textproc/minixmlto

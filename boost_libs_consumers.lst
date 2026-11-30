@@ -157,14 +157,12 @@ science/simgrid
 science/votca
 security/botan3
 security/i2pd
-security/spass
 sysutils/frand
 sysutils/glogg
 sysutils/logstalgia
 sysutils/nix
 sysutils/twmn
 textproc/libixion
-textproc/libkolabxml
 textproc/luceneplusplus
 textproc/source-highlight
 textproc/xmlwrapp

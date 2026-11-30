@@ -162,7 +162,6 @@ science/simgrid
 science/votca
 security/botan2
 security/i2pd
-security/spass
 sysutils/facter
 sysutils/frand
 sysutils/glogg
@@ -171,7 +170,6 @@ sysutils/nix
 sysutils/pxp-agent
 sysutils/twmn
 textproc/libixion
-textproc/libkolabxml
 textproc/luceneplusplus
 textproc/randlm
 textproc/source-highlight

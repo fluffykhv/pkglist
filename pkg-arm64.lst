@@ -824,7 +824,6 @@ net/ktnef
 net/libgravatar
 net/libkgapi
 net/libksieve
-net/libmaia
 net/mailcommon
 net/mailimporter
 net/messagelib
@@ -963,7 +962,6 @@ security/py-certbot-nginx
 security/py-gpg
 security/py-mkpasswd
 security/qtkeychain@all
-security/spass-qt5
 security/sshguard
 security/ssl-admin
 security/sudo
@@ -1134,7 +1132,6 @@ textproc/kf6-sonnet
 textproc/kf6-syntax-highlighting
 textproc/kompare
 textproc/kreport
-textproc/libkolabxml
 textproc/libkomparediff2
 textproc/libxml2-python
 textproc/markdownpart
