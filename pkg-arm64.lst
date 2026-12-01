@@ -242,7 +242,6 @@ devel/ipython
 devel/jenkins
 devel/kapptemplate
 devel/kcachegrind
-devel/kdbg
 devel/kdesdk
 devel/kdesdk-thumbnailers
 devel/kdevelop
@@ -289,7 +288,6 @@ devel/ktextaddons
 devel/lazygit
 devel/libayatana-appindicator
 devel/libclc
-devel/libdbusmenu-qt@all
 devel/libev
 devel/liblxqt
 devel/libmaa
@@ -376,7 +374,6 @@ devel/qt6-scxml
 devel/qt6-tools
 devel/qt6-translations
 devel/qtcreator
-devel/qt-maybe
 devel/rttr
 devel/ruby-gems
 devel/samurai
@@ -1044,7 +1041,6 @@ sysutils/lxqt-admin
 sysutils/lxqt-config
 sysutils/lxqt-policykit
 sysutils/lxqt-powermanagement
-sysutils/lxqt-qtplugin
 sysutils/mkdesktop
 sysutils/monit
 sysutils/ncdu
@@ -1304,8 +1300,6 @@ x11-fonts/vollkorn-ttf
 x11-fonts/webfonts
 x11-themes/Kvantum@all
 x11-themes/adwaita-icon-theme
-x11-themes/adwaita-qt5
-x11-themes/adwaita-qt6
 x11-themes/ant-dracula-theme
 x11-themes/cursor-chameleon-anthracite
 x11-themes/cursor-chameleon-darkskyblue
@@ -1391,7 +1385,6 @@ x11-wm/lxqt-panel
 x11-wm/lxqt-session
 x11-wm/plasma6-kdecoration
 x11-wm/plasma6-kwin
-x11-wm/theseus-ship
 x11/coreterminal
 x11/disman
 x11/docker-tray

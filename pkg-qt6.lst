@@ -7,7 +7,6 @@ comms/qt6-serialbus
 comms/qt6-serialport
 deskutils/copyq@qt6
 devel/cmake-gui@qt6
-devel/libdbusmenu-qt@qt6
 devel/qca@qt6
 devel/py-qt6@all
 devel/qt6
@@ -45,7 +44,6 @@ security/qtkeychain@qt6
 textproc/fcitx5-qt@qt6
 www/qt6-webchannel
 www/qt6-websockets
-x11-themes/adwaita-qt6
 x11-toolkits/qt6-charts
 x11-toolkits/qt6-datavis3d
 x11-toolkits/qt6-declarative

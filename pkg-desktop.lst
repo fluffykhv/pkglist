@@ -195,7 +195,6 @@ devel/heaptrack
 devel/injeqt
 devel/kapptemplate
 devel/kcachegrind
-devel/kdbg
 devel/kde-dev-scripts
 devel/kde-dev-utils
 devel/kdesdk
@@ -240,8 +239,6 @@ devel/kirigami-gallery
 devel/kommit
 devel/kpublictransport
 devel/ktextaddons
-devel/libdbusmenu-qt
-devel/libdbusmenu-qt@qt6
 devel/libfmt
 devel/liblxqt
 devel/libmaa
@@ -274,7 +271,6 @@ devel/qca@all
 devel/qcoro
 devel/qscintilla2-designerplugin
 devel/qscintilla2
-devel/qt-maybe
 devel/qt5
 devel/qt5-assistant
 devel/qt5-buildtools
@@ -812,7 +808,6 @@ sysutils/lxqt-config
 sysutils/lxqt-policykit
 sysutils/lxqt-powermanagement
 sysutils/lxqt-qt6plugin
-sysutils/lxqt-qtplugin
 sysutils/mkdesktop
 sysutils/plasma-pass
 sysutils/plasma6-discover
@@ -934,8 +929,6 @@ x11-fonts/vollkorn-ttf
 x11-fonts/webfonts
 x11-servers/xorg-server@all
 x11-themes/adwaita-icon-theme
-x11-themes/adwaita-qt5
-x11-themes/adwaita-qt6
 x11-themes/ant-dracula-theme
 x11-themes/cursor-chameleon-anthracite
 x11-themes/cursor-chameleon-darkskyblue
@@ -1030,7 +1023,6 @@ x11-wm/lxqt-session
 x11-wm/plasma6-kdecoration
 x11-wm/plasma6-kwin
 x11-wm/plasma6-kwin-x11
-x11-wm/theseus-ship
 x11/budgie
 x11/coreterminal
 x11/disman

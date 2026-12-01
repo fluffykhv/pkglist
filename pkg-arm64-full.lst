@@ -213,7 +213,6 @@ devel/ipython@all
 devel/jenkins
 devel/kapptemplate
 devel/kcachegrind
-devel/kdbg
 devel/kde-dev-scripts
 devel/kde-dev-utils
 devel/kdesdk
@@ -259,8 +258,6 @@ devel/ktextaddons
 devel/kyua
 devel/lazygit
 devel/libclc
-devel/libdbusmenu-qt
-devel/libdbusmenu-qt@all
 devel/liblxqt
 devel/libmaa
 devel/libphonenumber
@@ -305,7 +302,6 @@ devel/qca@all
 devel/qcoro
 devel/qscintilla2-designerplugin-qt5
 devel/qscintilla2-qt5
-devel/qt-maybe
 devel/qt5
 devel/qt5-assistant
 devel/qt5-buildtools
@@ -966,7 +962,6 @@ sysutils/lxqt-admin
 sysutils/lxqt-config
 sysutils/lxqt-policykit
 sysutils/lxqt-powermanagement
-sysutils/lxqt-qtplugin
 sysutils/mkdesktop
 sysutils/monit
 sysutils/ncdu
@@ -1213,8 +1208,6 @@ x11-fonts/victor-mono-ttf
 x11-fonts/vollkorn-ttf
 x11-fonts/webfonts
 x11-themes/adwaita-icon-theme
-x11-themes/adwaita-qt5
-x11-themes/adwaita-qt6
 x11-themes/ant-dracula-theme
 x11-themes/cursor-chameleon-anthracite
 x11-themes/cursor-chameleon-darkskyblue
@@ -1292,7 +1285,6 @@ x11-wm/lxqt-panel
 x11-wm/lxqt-session
 x11-wm/plasma5-kdecoration
 x11-wm/plasma5-kwin
-x11-wm/theseus-ship
 x11/coreterminal
 x11/disman
 x11/docker-tray

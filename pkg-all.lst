@@ -336,7 +336,6 @@ devel/ipython
 devel/jenkins
 devel/kapptemplate
 devel/kcachegrind
-devel/kdbg
 devel/kde-dev-scripts
 devel/kde-dev-utils
 devel/kdesdk
@@ -384,9 +383,6 @@ devel/ktextaddons
 devel/lazygit
 devel/libayatana-appindicator
 devel/libclc
-devel/libdbusmenu-qt
-devel/libdbusmenu-qt@all
-devel/libdbusmenu-qt@qt6
 devel/libev
 devel/libfmt
 devel/liblxqt
@@ -494,7 +490,6 @@ devel/qscintilla2
 devel/qscintilla2-designerplugin
 devel/qscintilla2-designerplugin@all
 devel/qscintilla2@all
-devel/qt-maybe
 devel/qt5
 devel/qt5-assistant
 devel/qt5-buildtools
@@ -1574,7 +1569,6 @@ sysutils/lxqt-config
 sysutils/lxqt-policykit
 sysutils/lxqt-powermanagement
 sysutils/lxqt-qt6plugin
-sysutils/lxqt-qtplugin
 sysutils/mkdesktop
 sysutils/monit
 sysutils/munin-contrib
@@ -1927,8 +1921,6 @@ x11-fonts/vollkorn-ttf
 x11-fonts/webfonts
 x11-servers/xorg-server@all
 x11-themes/adwaita-icon-theme
-x11-themes/adwaita-qt5
-x11-themes/adwaita-qt6
 x11-themes/ant-dracula-theme
 x11-themes/cursor-chameleon-anthracite
 x11-themes/cursor-chameleon-darkskyblue
@@ -2048,7 +2040,6 @@ x11-wm/plasma6lts-kdecoration
 x11-wm/plasma6lts-kwin
 x11-wm/plasma6lts-kwin-x11
 x11-wm/sway
-x11-wm/theseus-ship
 x11-wm/wayfire
 x11-wm/windowmaker
 x11-wm/xfce4
