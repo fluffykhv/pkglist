@@ -967,6 +967,8 @@ mail/spamass-rules
 mail/spamassassin
 mail/stalwart
 mail/stalwart-cli
+mail/stalwart-migrate
+mail/stalwart-proxy
 mail/sympa
 mail/vexim
 math/analitza

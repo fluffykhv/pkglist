@@ -335,6 +335,8 @@ mail/spamass-ixhash
 mail/spamass-rules
 mail/stalwart
 mail/stalwart-cli
+mail/stalwart-migrate
+mail/stalwart-proxy
 mail/sympa
 mail/vexim
 math/z3
