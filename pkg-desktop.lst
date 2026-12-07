@@ -974,7 +974,6 @@ x11-themes/wallpapers-freebsd-kde
 x11-themes/xfce-icons-elementary
 x11-toolkits/gstreamer1-plugins-gtk
 x11-toolkits/gstreamer1-plugins-pango
-x11-toolkits/gstreamer1-plugins-qt5
 x11-toolkits/gstreamer1-plugins-qt6
 x11-toolkits/kf6-attica
 x11-toolkits/kf6-kcompletion
