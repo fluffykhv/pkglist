@@ -529,6 +529,9 @@ graphics/gpu-firmware-kmod
 graphics/gpu-firmware-radeon-kmod@all
 graphics/gwenview
 graphics/hugin
+graphics/icc-profiles-adobe-cs4
+graphics/icc-profiles-basiccolor
+graphics/icc-profiles-openicc
 graphics/inkscape
 graphics/kamera
 graphics/katarakt

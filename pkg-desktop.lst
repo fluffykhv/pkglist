@@ -451,6 +451,9 @@ graphics/gstreamer1-plugins-webp
 graphics/gstreamer1-plugins-zbar
 graphics/gwenview
 graphics/hugin
+graphics/icc-profiles-adobe-cs4
+graphics/icc-profiles-basiccolor
+graphics/icc-profiles-openicc
 graphics/inkscape
 graphics/kamera
 graphics/katarakt

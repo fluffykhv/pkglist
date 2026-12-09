@@ -771,6 +771,9 @@ graphics/gwenview
 graphics/hugin
 graphics/ImageMagick6@all
 graphics/ImageMagick7@all
+graphics/icc-profiles-adobe-cs4
+graphics/icc-profiles-basiccolor
+graphics/icc-profiles-openicc
 graphics/inkscape
 graphics/kamera
 graphics/katarakt
