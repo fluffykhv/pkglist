@@ -912,6 +912,7 @@ mail/astroid
 mail/bogofilter
 mail/bogofilter-kc
 mail/bogofilter-sqlite
+mail/bulwark-lite
 mail/dbmail
 mail/dovecot-fts-xapian
 mail/dovecot-pigeonhole
