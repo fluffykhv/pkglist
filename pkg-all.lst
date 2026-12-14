@@ -1252,7 +1252,6 @@ net/incidenceeditor
 net/ipxe
 net/isc-dhcp44-client
 net/isc-dhcp44-server
-net/kcalutils
 net/kdenetwork
 net/kdenetwork-filesharing
 net/kea
