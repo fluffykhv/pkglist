@@ -67,8 +67,6 @@ lang/php84-extensions
 lang/php85-extensions
 lang/php86-extensions
 lang/python
-lang/python2
-lang/python27
 lang/python3
 lang/rust
 mail/mutt
