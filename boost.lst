@@ -118,7 +118,6 @@ games/openmw
 games/py-fife
 games/scummvm-tools
 games/supertux2
-games/traingame
 games/vamos
 games/vcmi
 games/violetland
@@ -206,7 +205,6 @@ net-p2p/amule
 net-p2p/bitcoin
 net-p2p/bitcoin-daemon
 net-p2p/bitcoin-utils
-net-p2p/eiskaltdcpp-lib
 net-p2p/libtorrent-rasterbar2
 net-p2p/litecoin
 net-p2p/litecoin-daemon
@@ -264,7 +262,6 @@ security/botan3
 security/fizz
 security/i2pd
 security/kleopatra
-sysutils/frand
 sysutils/glogg
 sysutils/logstalgia
 sysutils/nix

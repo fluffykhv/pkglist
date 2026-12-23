@@ -38,7 +38,6 @@ devel/avro-cpp
 devel/axmldec
 devel/codeblocks
 devel/collada-dom
-devel/cpp-netlib
 devel/fbthrift
 devel/folly
 devel/gdb
@@ -68,13 +67,11 @@ games/burr-tools
 games/colobot
 games/domino-chain
 games/freeorion
-games/frogatto
 games/leela-zero
 games/openmw
 games/py-fife
 games/scummvm-tools
 games/supertux2
-games/traingame
 games/vamos
 games/violetland
 games/wesnoth
@@ -124,7 +121,6 @@ multimedia/musikcube
 net-mgmt/fastnetmon
 net-mgmt/icinga2
 net-mgmt/metronome
-net-p2p/eiskaltdcpp-lib
 net-p2p/litecoin
 net-p2p/litecoin-daemon
 net-p2p/litecoin-utils
@@ -157,11 +153,9 @@ science/simgrid
 science/votca
 security/botan3
 security/i2pd
-sysutils/frand
 sysutils/glogg
 sysutils/logstalgia
 sysutils/nix
-sysutils/twmn
 textproc/libixion
 textproc/luceneplusplus
 textproc/source-highlight
