@@ -95,6 +95,8 @@ audio/juk
 audio/kid3@all
 audio/kmix
 audio/kwave
+audio/libamrnb
+audio/libamrwb
 audio/libcanberra-gstreamer
 audio/libcanberra-gtk2
 audio/libcanberra-gtk3
@@ -391,6 +393,7 @@ devel/libphonenumber
 devel/libqt6xdg
 devel/libsigrokdecode
 devel/libuv
+devel/libxsd
 devel/llvm
 devel/lmdbg
 devel/lokalize
@@ -1868,6 +1871,8 @@ www/xoops
 www/zenphoto
 x11-clocks/kteatime
 x11-clocks/ktimer
+x11-drivers/xorg-drivers
+x11-drivers/xorgxrdp
 x11-fm/dolphin
 x11-fm/doublecmd@all
 x11-fm/konqueror
@@ -2054,6 +2059,7 @@ x11/kde
 x11/kde-baseapps
 x11/kde-gear
 x11/kdisplay
+x11/kf5-frameworks
 x11/kf6-frameworkintegration
 x11/kf6-frameworks
 x11/kf6-kded

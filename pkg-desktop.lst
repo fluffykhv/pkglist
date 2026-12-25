@@ -245,6 +245,7 @@ devel/libmaa
 devel/libphonenumber
 devel/libqt6xdg
 devel/libsigrokdecode
+devel/libxsd
 devel/lmdbg
 devel/lokalize
 devel/meson-python@all
@@ -894,6 +895,8 @@ www/qt6-webview
 www/rubygem-raphael-rails
 x11-clocks/kteatime
 x11-clocks/ktimer
+x11-drivers/xorg-drivers
+x11-drivers/xorgxrdp
 x11-fm/dolphin
 x11-fm/doublecmd@all
 x11-fm/konqueror
